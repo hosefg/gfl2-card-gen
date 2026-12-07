@@ -1,0 +1,72 @@
+{
+  "weapons": [
+    { "id": "unspoken-calling", "name": "Unspoken Calling", "rarity": 5, "weaponType": "SMG", "signatureDollId": "suomi", "passive": "Increases Freeze damage dealt by allies with Frost Barrier and boosts shield potency.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "banshees-whisper", "name": "Banshee's Whisper", "rarity": 5, "weaponType": "SMG", "signatureDollId": "vector", "passive": "Amplifies Burn AoE damage and boosts team Burn damage against ignited targets.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "juggernaut", "name": "Juggernaut", "rarity": 5, "weaponType": "SMG", "signatureDollId": "zhaohui", "passive": "Increases Hydro damage and grants bonus movement after deploying tactical skills.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "infernal-valor", "name": "Infernal Valor", "rarity": 5, "weaponType": "SMG", "signatureDollId": "peri", "passive": "Boosts defensive mitigation and Burn counterattack damage.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "schlitzohr", "name": "Schlitzohr", "rarity": 5, "weaponType": "SMG", "signatureDollId": "leva", "passive": "Increases Electric damage and Crit DMG against targets affected by Negative Charge.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "lowenjunges", "name": "Löwenjunges", "rarity": 5, "weaponType": "SMG", "signatureDollId": "lenna", "passive": "Enhances Electric debuff application and boosts team Electric damage.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "wanderer-magnum", "name": "Wanderer Magnum", "rarity": 5, "weaponType": "SMG", "signatureDollId": "robella", "passive": "Increases Freeze damage and ignores a portion of target DEF on follow-up hits.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "crimson-covenant", "name": "Crimson Covenant", "rarity": 5, "weaponType": "SMG", "signatureDollId": "sakura", "passive": "Increases Burn damage and Crit DMG during high-mobility engagements.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "perihelion", "name": "Perihelion", "rarity": 5, "weaponType": "SMG", "signatureDollId": "lainie", "passive": "Boosts Physical Crit DMG and ignores target cover mitigation.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "enthalpic-antinomy", "name": "Enthalpic Antinomy", "rarity": 5, "weaponType": "SMG", "signatureDollId": "harpsy", "passive": "Increases Corrosion damage against enemies with multiple debuffs.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "classified-manuscript", "name": "Classified Manuscript", "rarity": 5, "weaponType": "SMG", "passive": "Grants extra movement and ATK boost after traversing tiles.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "svarog", "name": "Svarog", "rarity": 5, "weaponType": "SMG", "signatureDollId": "papasha", "passive": "Ignores a portion of target DEF and empowers active skill damage.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+
+    { "id": "golden-melody", "name": "Golden Melody", "rarity": 5, "weaponType": "AR", "signatureDollId": "qiongjiu", "passive": "Increases Support Action and Burn damage dealt after triggering follow-up attacks.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "planeta", "name": "Planeta", "rarity": 5, "weaponType": "AR", "signatureDollId": "tololo", "passive": "Increases damage of extra actions and Hydro skills after gaining Confectance.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "skylla", "name": "Skylla", "rarity": 5, "weaponType": "AR", "signatureDollId": "klukai", "passive": "Massively increases Corrosion AoE damage and ignores target DEF.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "daydream", "name": "Daydream", "rarity": 5, "weaponType": "AR", "signatureDollId": "mechty", "passive": "Boosts Corrosion damage for allies and enhances Support Action output.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "heavy-strings", "name": "Heavy Strings", "rarity": 5, "weaponType": "AR", "signatureDollId": "daiyan", "passive": "Increases Physical damage and Crit Rate based on tiles moved.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "maids-rules", "name": "Maid's Rules", "rarity": 5, "weaponType": "AR", "signatureDollId": "centaureissi", "passive": "Enhances healing output and grants Burn damage bonus to healed allies.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "sparkling-centerstage", "name": "Sparkling Centerstage", "rarity": 5, "weaponType": "AR", "signatureDollId": "yoohee", "passive": "Boosts Physical team buffs and increases DEF shred potency.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "sylvan-elf", "name": "Sylvan Elf", "rarity": 5, "weaponType": "AR", "signatureDollId": "belka", "passive": "Boosts Electric damage and mobility on flanking strikes.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "aglaea", "name": "Aglaea", "rarity": 5, "weaponType": "AR", "signatureDollId": "andoris", "passive": "Strengthens turrets/barriers and increases Electric mitigation.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "leaping-tiger", "name": "Leaping Tiger", "rarity": 5, "weaponType": "AR", "signatureDollId": "jiangyu", "passive": "Increases Electric damage and empowers ambush counterattacks.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "6p33", "name": "6P33", "rarity": 5, "weaponType": "AR", "signatureDollId": "alva", "passive": "Enhances Freeze support buffs and increases squad Crit DMG.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "6p71", "name": "6P71", "rarity": 5, "weaponType": "AR", "signatureDollId": "voymastina", "passive": "Increases Physical burst damage and ignores enemy armor.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "chernobog", "name": "Chernobog", "rarity": 5, "weaponType": "AR", "signatureDollId": "koleda", "passive": "Increases Hydro damage and ATK after triggering extra actions.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "guerno", "name": "Guerno", "rarity": 5, "weaponType": "AR", "passive": "Steady ATK and Crit boost across elemental and physical skills.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "robinson-modular-rifle", "name": "Robinson Modular Rifle", "rarity": 4, "weaponType": "AR", "passive": "Steady ATK increase when attacking targets in cover or under elemental debuffs.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+
+    { "id": "bittersweet-caramel", "name": "Bittersweet Caramel", "rarity": 5, "weaponType": "RF", "signatureDollId": "makiatto", "passive": "Boosts Freeze damage and Crit DMG against targets affected by Frostbite.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "eulogistic-verse", "name": "Eulogistic Verse", "rarity": 5, "weaponType": "RF", "signatureDollId": "dushevnaya", "passive": "Increases Freeze damage dealt by the squad and extends debuff duration.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "radiance", "name": "Radiance", "rarity": 5, "weaponType": "RF", "signatureDollId": "springfield", "passive": "Scales healing and Hydro damage bonus with Max HP.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "guardian-silverwing", "name": "Guardian Silverwing", "rarity": 5, "weaponType": "RF", "signatureDollId": "nikketa", "passive": "Increases Hydro single-target and summon damage significantly.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "nighttide-nocturne", "name": "Nighttide Nocturne", "rarity": 5, "weaponType": "RF", "signatureDollId": "loreley", "passive": "Increases Burn support buffs and ATK scaling.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "samosek", "name": "Samosek", "rarity": 5, "weaponType": "RF", "signatureDollId": "mosin-nagant", "passive": "Boosts Electric damage and grants bonus damage on Stability Break.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "arcana", "name": "Arcana", "rarity": 4, "weaponType": "RF", "passive": "Increases Crit Rate and single-target damage when attacking from full HP.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+
+    { "id": "trailblazer", "name": "Trailblazer", "rarity": 5, "weaponType": "SG", "signatureDollId": "qiuhua", "passive": "Amplifies Burn shotgun burst and close-range stability shred.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "thorn-criterion", "name": "Thorn Criterion", "rarity": 5, "weaponType": "SG", "signatureDollId": "lind", "passive": "Increases Corrosion shotgun damage and triggers bonus damage on corroded targets.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "dulcet-defender", "name": "Dulcet Defender", "rarity": 5, "weaponType": "SG", "signatureDollId": "helen", "passive": "Increases Freeze damage resistance and Bulwark counterattack output.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "mezzaluna", "name": "Mezzaluna", "rarity": 5, "weaponType": "SG", "signatureDollId": "sabrina", "passive": "Boosts Hydro counterattacks and grants extra stability recovery.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "heart-seeker", "name": "Heart Seeker", "rarity": 5, "weaponType": "SG", "signatureDollId": "vepley", "passive": "Increases AoE shotgun damage and bonus damage against movement-debuffed enemies.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "expeditionary-pigeon", "name": "Expeditionary Pigeon", "rarity": 4, "weaponType": "SG", "passive": "Boosts AoE skill damage against exposed targets.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+
+    { "id": "optical-illusion", "name": "Optical Illusion", "rarity": 5, "weaponType": "MG", "signatureDollId": "peritya", "passive": "Increases AoE Corrosion damage and Support Action trigger potency.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "toysmith", "name": "Toysmith", "rarity": 5, "weaponType": "MG", "signatureDollId": "lewis", "passive": "Boosts Burn single-target burst and turret/summon fire.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "mjolnir", "name": "Mjolnir", "rarity": 5, "weaponType": "MG", "passive": "Increases DEF ignore and AoE suppression damage.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+
+    { "id": "iaso", "name": "Iaso", "rarity": 5, "weaponType": "HG", "signatureDollId": "florence", "passive": "Boosts Hydro healing, cleanse efficiency, and ally ATK buffs.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "hestia", "name": "Hestia", "rarity": 5, "weaponType": "HG", "signatureDollId": "faye", "passive": "Increases Physical & single-target damage after applying debuffs.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "stetchkin", "name": "Stechkin", "rarity": 4, "weaponType": "HG", "passive": "Increases support buff potency and restores stability.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+
+    { "id": "feathered-edge", "name": "Feathered Edge", "rarity": 5, "weaponType": "BLD", "signatureDollId": "ullrid", "passive": "Increases melee skill damage and grants bonus ATK on sequential strikes.", "icon": "/assets/placeholders/weapon-placeholder.svg" },
+    { "id": "hare", "name": "Hare", "rarity": 4, "weaponType": "BLD", "passive": "Increases melee damage after moving 4 or more tiles.", "icon": "/assets/placeholders/weapon-placeholder.svg" }
+  ],
+  "attachmentSets": [
+    { "id": "none", "name": "None", "bonus": "No set bonus (e.g., Muzzle slot)." },
+    { "id": "phase-strike", "name": "Phase Strike", "bonus": "Damage dealt to targets with elemental debuffs +15%." },
+    { "id": "summon-boost", "name": "Summon Boost", "bonus": "Damage dealt by this unit and its summons +20%." },
+    { "id": "ballistic-boost", "name": "Ballistic Boost", "bonus": "Physical damage dealt +20%." },
+    { "id": "freeze-boost", "name": "Freeze Boost", "bonus": "Freeze damage dealt +20%." },
+    { "id": "burn-boost", "name": "Burn Boost", "bonus": "Burn damage dealt +20%." },
+    { "id": "hydro-boost", "name": "Hydro Boost", "bonus": "Hydro damage dealt +20%." },
+    { "id": "corrosion-boost", "name": "Corrosion Boost", "bonus": "Corrosion damage dealt +20%." },
+    { "id": "electric-boost", "name": "Electric Boost", "bonus": "Electric damage dealt +20%." },
+    { "id": "emergency-repair", "name": "Emergency Repair", "bonus": "Healing and shield strength +15%." },
+    { "id": "ultimate-pursuit", "name": "Ultimate Pursuit", "bonus": "Targeted active skill damage +15%." },
+    { "id": "allay-support", "name": "Allay Support", "bonus": "Support healing and buff potency +15%." }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "fixedKeys": [
+    { "id": "suomi-k1", "dollId": "suomi", "name": "Winter's Blessing", "node": "2-1", "summary": "Frost Barrier cleanses 1 debuff on allies." },
+    { "id": "suomi-k2", "dollId": "suomi", "name": "Snowy Day", "node": "2-3", "summary": "Restores extra stability when applying Frost Barrier." },
+    { "id": "suomi-k3", "dollId": "suomi", "name": "Snowfield Etiquette", "node": "4-1", "summary": "Applies Avalanche stacks on Freeze hits." },
+    { "id": "suomi-k4", "dollId": "suomi", "name": "Cold-Resistant Structure", "node": "4-3", "summary": "Increases shield cap based on Suomi's ATK." },
+    { "id": "suomi-k5", "dollId": "suomi", "name": "Frost Protection", "node": "6-1", "summary": "Allies with Frost Barrier gain Freeze damage bonus." },
+    { "id": "suomi-k6", "dollId": "suomi", "name": "Warmth of Home", "node": "6-3", "summary": "Starts combat with bonus Confectance Index." },
+
+    { "id": "qiongjiu-k1", "dollId": "qiongjiu", "name": "Support Protocol", "node": "2-1", "summary": "Support Action applies Overburn to target." },
+    { "id": "qiongjiu-k2", "dollId": "qiongjiu", "name": "Ember Amplification", "node": "2-3", "summary": "Increases Burn damage on targets with Overburn." },
+    { "id": "qiongjiu-k3", "dollId": "qiongjiu", "name": "Focused Fire", "node": "4-1", "summary": "Gains ATK stack after each Support Action." },
+    { "id": "qiongjiu-k4", "dollId": "qiongjiu", "name": "Tactical Relay", "node": "4-3", "summary": "Extends Support Action range and stability shred." },
+    { "id": "qiongjiu-k5", "dollId": "qiongjiu", "name": "Scorched Earth", "node": "6-1", "summary": "Ultimate grants extra Support Action charges." },
+    { "id": "qiongjiu-k6", "dollId": "qiongjiu", "name": "Overburn Resonance", "node": "6-3", "summary": "Detonates Burn stacks for bonus AoE damage." },
+
+    { "id": "tololo-k1", "dollId": "tololo", "name": "Stargazer's Vow", "node": "2-1", "summary": "Gains Lightspike stacks on Hydro skills." },
+    { "id": "tololo-k2", "dollId": "tololo", "name": "Orbital Shift", "node": "2-3", "summary": "Extra Action gains +15% Crit Rate." },
+    { "id": "tololo-k3", "dollId": "tololo", "name": "Tidal Surge", "node": "4-1", "summary": "Applies Hydro Weakness before calculating damage." },
+    { "id": "tololo-k4", "dollId": "tololo", "name": "Lightspike Echo", "node": "4-3", "summary": "Restores 1 Confectance after eliminating a target." },
+    { "id": "tololo-k5", "dollId": "tololo", "name": "Astral Alignment", "node": "6-1", "summary": "Boosts damage when holding 3+ buffs." },
+    { "id": "tololo-k6", "dollId": "tololo", "name": "Celestial Momentum", "node": "6-3", "summary": "Increases mobility and damage during Extra Action." },
+
+    { "id": "makiatto-k1", "dollId": "makiatto", "name": "Absolute Calm", "node": "2-1", "summary": "Increases Crit Rate while Frost Barrier is active." },
+    { "id": "makiatto-k2", "dollId": "makiatto", "name": "Frostbite Snipe", "node": "2-3", "summary": "Intercept shots deal increased Freeze damage." },
+    { "id": "makiatto-k3", "dollId": "makiatto", "name": "Cold Precision", "node": "4-1", "summary": "Applies Frigid debuff on critical hits." },
+    { "id": "makiatto-k4", "dollId": "makiatto", "name": "Icebound Ambush", "node": "4-3", "summary": "Gains bonus Crit DMG against debuffed enemies." },
+    { "id": "makiatto-k5", "dollId": "makiatto", "name": "Zero-Degree Sight", "node": "6-1", "summary": "Ignores portion of enemy DEF during Alert." },
+    { "id": "makiatto-k6", "dollId": "makiatto", "name": "Silent Retribution", "node": "6-3", "summary": "Restores Confectance after Alert counterattack." },
+
+    { "id": "klukai-k1", "dollId": "klukai", "name": "Toxic Detonation", "node": "2-1", "summary": "Increases Corrosion blast radius and damage." },
+    { "id": "klukai-k2", "dollId": "klukai", "name": "Speed Demon", "node": "2-3", "summary": "Restores Confectance when defeating enemies with Ultimate." },
+    { "id": "klukai-k3", "dollId": "klukai", "name": "Corrosive Trail", "node": "4-1", "summary": "Applies Defense Down II to targets hit by AoE skills." },
+    { "id": "klukai-k4", "dollId": "klukai", "name": "All You Need", "node": "4-3", "summary": "Boosts Corrosion damage against bosses and elites." },
+    { "id": "klukai-k5", "dollId": "klukai", "name": "Precision Barrage", "node": "6-1", "summary": "Increases Crit DMG on multi-target detonations." },
+    { "id": "klukai-k6", "dollId": "klukai", "name": "Chain Dissolution", "node": "6-3", "summary": "Triggers secondary Corrosion explosions on debuffed foes." },
+
+    { "id": "vector-k1", "dollId": "vector", "name": "Blazing Trail", "node": "2-1", "summary": "Extends Incendiary Tile duration and Burn tick damage." },
+    { "id": "vector-k2", "dollId": "vector", "name": "Scorching Support", "node": "2-3", "summary": "Increases squad Burn Support Action damage." },
+    { "id": "vector-k3", "dollId": "vector", "name": "Wildfire Spread", "node": "4-1", "summary": "Applies Overburn to all enemies within AoE blast." },
+    { "id": "vector-k4", "dollId": "vector", "name": "Ash & Ember", "node": "4-3", "summary": "Restores Confectance when allies trigger Burn reactions." },
+    { "id": "vector-k5", "dollId": "vector", "name": "Pyromaniac", "node": "6-1", "summary": "Boosts Burn Weakness debuff effectiveness." },
+    { "id": "vector-k6", "dollId": "vector", "name": "Ignition Cascade", "node": "6-3", "summary": "Grants extra Support Action charges on Ultimate." },
+
+    { "id": "springfield-k1", "dollId": "springfield", "name": "Gentle Brew", "node": "2-1", "summary": "Increases Overflow HP shield cap for all allies." },
+    { "id": "springfield-k2", "dollId": "springfield", "name": "Tidal Grace", "node": "2-3", "summary": "Boosts Hydro damage dealt by healed allies." },
+    { "id": "springfield-k3", "dollId": "springfield", "name": "Calm Waters", "node": "4-1", "summary": "Cleanses 2 debuffs when casting active heal." },
+    { "id": "springfield-k4", "dollId": "springfield", "name": "Taryz's Aid", "node": "4-3", "summary": "Enhances summon follow-up stability shred." },
+    { "id": "springfield-k5", "dollId": "springfield", "name": "Serene Command", "node": "6-1", "summary": "Restores Confectance to lowest-index Hydro ally." },
+    { "id": "springfield-k6", "dollId": "springfield", "name": "Cafe Hospitality", "node": "6-3", "summary": "Grants permanent Max HP and Hydro DMG aura." },
+
+    { "id": "koleda-k1", "dollId": "koleda", "name": "Creed", "node": "2-1", "summary": "Grants Kinetic Recovery and 2 stacks of Upshift for 3 turns at battle start; Sinveiler also gains Kinetic Recovery." },
+    { "id": "koleda-k2", "dollId": "koleda", "name": "No Time To Die", "node": "2-3", "summary": "Prevents Sinveiler's HP from dropping below 1 on lethal damage until end of round (2-round cooldown)." },
+    { "id": "koleda-k3", "dollId": "koleda", "name": "Extreme Measures", "node": "4-1", "summary": "At turn start with 5 stacks of Upshift, cleanses movement debuffs and Command Prohibition." },
+    { "id": "koleda-k4", "dollId": "koleda", "name": "Fixed Key 4-3", "node": "4-3", "summary": "Koleda Neural Helix Fixed Key unlocked at node 4-3." },
+    { "id": "koleda-k5", "dollId": "koleda", "name": "That's My Name", "node": "6-1", "summary": "Applies Defense Down II (-30% DEF) for 2 turns before Koleda or Sinveiler attacks." },
+    { "id": "koleda-k6", "dollId": "koleda", "name": "Do or Die", "node": "6-3", "summary": "While in S/S+ Gear, Sinveiler gains +4% ATK per defeated enemy (up to +20%)." }
+  ],
+  "commonKeys": [
+    { "id": "ck-ultimate-pursuit", "name": "Ultimate Pursuit", "summary": "ATK +5%, Damage +7% to targets with debuffs." },
+    { "id": "ck-unwavering-resolve", "name": "Unwavering Resolve", "summary": "ATK +5%, Crit Rate +5% at full HP." },
+    { "id": "ck-cold-blooded", "name": "Cold-Blooded", "summary": "Crit DMG +10%, Elemental damage +5%." },
+    { "id": "ck-fierce-assault", "name": "Fierce Assault", "summary": "ATK +5%, Active skill damage +7%." },
+    { "id": "ck-tactical-insight", "name": "Tactical Insight", "summary": "ATK +5%, Support Action damage +7%." },
+    { "id": "ck-iron-wall", "name": "Iron Wall", "summary": "HP +5%, DEF +5%, Shield strength +10%." },
+    { "id": "ck-shared-courage", "name": "Shared Courage", "summary": "HP +5%, Grants ATK buff to adjacent allies." },
+    { "id": "ck-quick-reflexes", "name": "Quick Reflexes", "summary": "Crit Rate +5%, Mobility +1 on turn 1." },
+    { "id": "ck-all-you-need", "name": "All You Need (Klukai)", "summary": "ATK +5%, AoE damage +7%." },
+    { "id": "ck-quiet-precision", "name": "Quiet Precision (Makiatto)", "summary": "ATK +5%, Crit DMG +7% vs debuffed targets." },
+    { "id": "ck-overburn-spark", "name": "Overburn Spark (Sharkry)", "summary": "ATK +5%, Burn damage +7%." },
+    { "id": "ck-tidal-blessing", "name": "Tidal Blessing (Springfield)", "summary": "HP +5%, Healing & Hydro damage +7%." },
+    { "id": "ck-killer-vision", "name": "Killer Vision (Koleda)", "summary": "Damage +10% when unit or Physical Summon mobility >= target's." }
+  ]
+}
