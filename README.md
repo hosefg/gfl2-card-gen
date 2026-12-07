@@ -1,4 +1,6 @@
-# GFL2: Exilium Build Card Generator — User Manual
+# GFL2: Exilium Build Card Generator
+
+> **Live App:** **[https://gfl2-exilium-cards.pages.dev](https://gfl2-exilium-cards.pages.dev)**
 
 Create crisp, shareable **1200×675** T-Doll build cards for *Girls' Frontline 2: Exilium* (Global server — all **60 playable T-Dolls**). Everything runs **100% inside your browser** with zero account login, zero servers, and zero image uploads.
 
@@ -6,13 +8,19 @@ Create crisp, shareable **1200×675** T-Doll build cards for *Girls' Frontline 2
 
 ## Quick Start
 
-1. Open a terminal in the `gfl2-card-gen` folder and start the app:
+### Option A — Use Online (No Setup Required)
+1. Open **[https://gfl2-exilium-cards.pages.dev](https://gfl2-exilium-cards.pages.dev)** in your browser.
+2. Drop or `Ctrl+V` paste your in-game screenshots into the **7 import slots** (fastest!) or edit any field manually — the live card on the right updates instantly.
+
+### Option B — Run Locally
+1. Clone the repository and start the local dev server:
    ```bash
+   git clone https://github.com/hosefg/gfl2-card-gen.git
+   cd gfl2-card-gen
    npm install
    npm run dev
    ```
 2. Open **`http://localhost:3000`** in your browser.
-3. Either **drop your in-game screenshots into the 7 import slots** (fastest!) or edit any field manually — the live card on the right updates instantly.
 
 ---
 
@@ -22,7 +30,7 @@ Create crisp, shareable **1200×675** T-Doll build cards for *Girls' Frontline 2
 
 | # | Area | What It Does |
 | :---: | :--- | :--- |
-| **1** | **7-Slot Screenshot Import Board** | Dedicated upload tiles for **Unit Overview**, **Weapon Screen**, **Attachments 1–4**, and **Neural Helix Wheel** (auto-fills stats, substats, portrait, weapon art, and 7 key icons!). |
+| **1** | **7-Slot Screenshot Import Board** | Dedicated upload tiles for **Unit Overview**, **Weapon Screen**, **Attachments 1–4**, and **Neural Helix Wheel** (auto-fills stats, substats, portrait, weapon art, and 7 key icons). |
 | **2** | **3-Tab Manual Editor** | Fine-tune any value across **T-Doll & Stats**, **Weapon & Attachments**, and **Neural Helix**. |
 | **3** | **Live Card Preview** | Real-time `1200×675` (2× high-DPI) tactical build card preview. |
 | **4** | **Share & Export Bar** | Copy a compressed shareable link (`?b=...`) or download a crisp PNG image. |
@@ -102,8 +110,8 @@ When your build card looks ready, use the controls above the live preview.
 
 ![Step 5: Export PNG & Copy Share Link](docs/images/06-step5-export-share.png)
 
-1. **Copy Share Link (`1`):** Click **Copy Share Link** to copy a compressed `?b=...` URL to your clipboard (the button turns green and reads **Link Copied**). Anyone who opens your link gets your exact build stats, attachments, and keys loaded automatically.
-2. **Export PNG (`2`):** Click **Export PNG** to download a crisp high-resolution PNG file named `gfl2-<doll>-v<fort>-build.png` — including your cropped portrait, weapon art, and all 7 Neural Helix icons!
+1. **Copy Share Link (`1`):** Click **Copy Share Link** to copy a compressed `?b=...` URL to your clipboard (the button turns green and reads **Link Copied**). Anyone who opens your link on [gfl2-exilium-cards.pages.dev](https://gfl2-exilium-cards.pages.dev) gets your exact build stats, attachments, and keys loaded automatically.
+2. **Export PNG (`2`):** Click **Export PNG** to download a crisp high-resolution PNG file named `gfl2-<doll>-v<fort>-build.png` — including your cropped portrait, weapon art, and all 7 Neural Helix icons.
 3. **Final Build Card (`3`):** Your active build is **automatically saved** in browser `localStorage`, so refreshing won't lose your edits. Click **Reset Build** twice in the top-right header to start fresh.
 
 ---
@@ -116,3 +124,13 @@ When your build card looks ready, use the controls above the live preview.
 | **Crit Rate or Stability didn't update from Unit Overview.** | **Crit Rate** is hidden on the in-game Overview screen (only inside the `+` details popup), and single-digit **Stability** can be tiny on compressed screenshots — type those two values directly in the **T-Doll & Stats** tab. |
 | **OCR boxes don't line up on my windowed screenshot.** | Click **`ROI`** on that slot, drag **Offset X / Offset Y / ROI Scale** until the boxes match, and click **Re-scan ROI** — or switch to **Cropped Snippet** mode and paste a `Win+Shift+S` crop. |
 | **Does this tool ever ask for my GFL2 login or UID API?** | **No.** *Girls' Frontline 2: Exilium* has no public UID API. Any UID you enter is only drawn as an optional text watermark on your card. |
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 15 (App Router, `output: 'export'`), React 19, TypeScript, Tailwind CSS
+- **State & Validation:** Zustand + Zod + `lz-string` URL compression
+- **Card Rendering:** Native HTML5 Canvas 2D (`1200×675` @ 2× DPR)
+- **Client-Side OCR:** `tesseract.js` Web Workers + `fuse.js` fuzzy matching
+- **Hosting:** Cloudflare Pages ([https://gfl2-exilium-cards.pages.dev](https://gfl2-exilium-cards.pages.dev))
