@@ -68,6 +68,12 @@ interface BuildStoreState {
   setHelixIcons: (icons: HelixCroppedIcons | null) => void;
   setOcrState: (patch: Partial<OcrRuntimeState>) => void;
   clearFieldConfidence: (fieldKey: string) => void;
+  applyRecommendation: (patch: {
+    weaponId?: string;
+    setBonusId?: string;
+    fixedKeyIds?: string[];
+    fillEmptySubstats?: StatKey[];
+  }) => void;
   mergeOcrResult: (result: OcrParsedResult) => void;
   loadBuild: (build: DollBuild, options?: { fromUrl?: boolean }) => void;
   resetBuild: () => void;
@@ -389,6 +395,59 @@ export const useBuildStore = create<BuildStoreState>((set) => ({
       const next = { ...state.fieldConfidence };
       delete next[fieldKey];
       return { fieldConfidence: next };
+    }),
+
+  applyRecommendation: (patch) =>
+    set((state) => {
+      const nextConfidence = { ...state.fieldConfidence };
+      const currentAttachments = ensureFourAttachments(state.build.weapon.attachments);
+
+      const nextAttachments = currentAttachments.map((att) => {
+        let nextSetBonusId = att.setBonusId;
+        if (patch.setBonusId) {
+          nextSetBonusId = att.slot === 'muzzle' ? 'none' : patch.setBonusId;
+        }
+
+        let nextSubstats = att.substats;
+        if (
+          patch.fillEmptySubstats &&
+          patch.fillEmptySubstats.length > 0 &&
+          att.substats.length === 0
+        ) {
+          const maxForSlot = att.slot === 'muzzle' ? 4 : 3;
+          nextSubstats = patch.fillEmptySubstats
+            .slice(0, maxForSlot)
+            .map((key) => ({ key, value: 0 }));
+        }
+
+        return {
+          ...att,
+          setBonusId: nextSetBonusId,
+          substats: nextSubstats,
+        };
+      });
+
+      if (patch.weaponId) {
+        delete nextConfidence.weaponId;
+      }
+
+      return {
+        build: {
+          ...state.build,
+          weapon: {
+            ...state.build.weapon,
+            weaponId: patch.weaponId ?? state.build.weapon.weaponId,
+            attachments: nextAttachments,
+          },
+          neuralHelix: {
+            ...state.build.neuralHelix,
+            fixedKeys: patch.fixedKeyIds
+              ? patch.fixedKeyIds.slice(0, 3)
+              : state.build.neuralHelix.fixedKeys,
+          },
+        },
+        fieldConfidence: nextConfidence,
+      };
     }),
 
   mergeOcrResult: (result) =>

@@ -184,6 +184,60 @@ export interface KeysCatalog {
   commonKeys: CommonKeyEntry[];
 }
 
+export const FixedKeyNodeSchema = z.enum(['2-1', '2-3', '4-1', '4-3', '6-1', '6-3']);
+export type FixedKeyNode = z.infer<typeof FixedKeyNodeSchema>;
+
+export const DollRecommendationSchema = z.object({
+  dollId: z.string().min(1),
+  classTab: z.enum(['Sentinel', 'Bulwark', 'Vanguard', 'Support']),
+  signatureWeaponId: z.string().nullable(),
+  signatureWeaponName: z.string().nullable(),
+  investmentPath: z.object({
+    raw: z.string(),
+    steps: z.array(z.string()),
+    note: z.string().optional(),
+  }),
+  fixedKeys: z.object({
+    raw: z.string(),
+    primaryNumbers: z.array(z.number().int().min(1).max(6)),
+    primaryNodes: z.array(FixedKeyNodeSchema),
+  }),
+  commonKeys: z.object({
+    raw: z.string(),
+    groups: z.array(
+      z.object({
+        label: z.string(),
+        items: z.array(z.string()),
+      }),
+    ),
+  }),
+  statPriority: z.object({
+    raw: z.string(),
+    orderedKeys: z.array(StatKeySchema).min(1),
+    note: z.string().optional(),
+  }),
+  attachments: z.object({
+    raw: z.string(),
+    primaryId: z.string().nullable(),
+    fallbackId: z.string().nullable().optional(),
+    note: z.string().optional(),
+  }),
+  roleTags: z.array(z.string()),
+});
+
+export type DollRecommendation = z.infer<typeof DollRecommendationSchema>;
+
+export const RecommendationsCatalogSchema = z.object({
+  source: z.object({
+    name: z.string(),
+    url: z.string(),
+    syncedAt: z.string(),
+  }),
+  recommendations: z.record(z.string(), DollRecommendationSchema),
+});
+
+export type RecommendationsCatalog = z.infer<typeof RecommendationsCatalogSchema>;
+
 export interface OcrParsedResult {
   screenType: 'stats' | 'weapon' | 'attachment' | 'snippet';
   dollId?: string;

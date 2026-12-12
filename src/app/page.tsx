@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Cpu, Crosshair, RotateCcw, Shield, Sparkles, X } from 'lucide-react';
 import { CardCanvas } from '@/components/card/CardCanvas';
+import { BuildRecommendationPanel } from '@/components/editor/BuildRecommendationPanel';
 import { DollForm } from '@/components/editor/DollForm';
 import { HelixForm } from '@/components/editor/HelixForm';
 import { WeaponForm } from '@/components/editor/WeaponForm';
@@ -10,6 +11,7 @@ import { Dropzone } from '@/components/ocr/Dropzone';
 import {
   DollCatalogEntry,
   KeysCatalog,
+  RecommendationsCatalog,
   WeaponsCatalog,
 } from '@/lib/schema';
 import { decodeBuildFromParam } from '@/lib/share';
@@ -32,6 +34,8 @@ export default function HomePage() {
     fixedKeys: [],
     commonKeys: [],
   });
+  const [recommendationsCatalog, setRecommendationsCatalog] =
+    useState<RecommendationsCatalog | null>(null);
   const [catalogLoaded, setCatalogLoaded] = useState(false);
   const [storageReady, setStorageReady] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
@@ -46,21 +50,29 @@ export default function HomePage() {
     let active = true;
     async function loadCatalogs() {
       try {
-        const [dollsRes, weaponsRes, keysRes] = await Promise.all([
+        const [dollsRes, weaponsRes, keysRes, recsRes] = await Promise.all([
           fetch('/data/dolls.json'),
           fetch('/data/weapons.json'),
           fetch('/data/keys.json'),
+          fetch('/data/recommendations.json'),
         ]);
-        const [dollsData, weaponsData, keysData] = (await Promise.all([
+        const [dollsData, weaponsData, keysData, recsData] = (await Promise.all([
           dollsRes.json(),
           weaponsRes.json(),
           keysRes.json(),
-        ])) as [DollCatalogEntry[], WeaponsCatalog, KeysCatalog];
+          recsRes.ok ? recsRes.json() : Promise.resolve(null),
+        ])) as [
+          DollCatalogEntry[],
+          WeaponsCatalog,
+          KeysCatalog,
+          RecommendationsCatalog | null,
+        ];
 
         if (!active) return;
         setDolls(dollsData);
         setWeaponsCatalog(weaponsData);
         setKeysCatalog(keysData);
+        setRecommendationsCatalog(recsData);
         setCatalogLoaded(true);
       } catch {
         if (!active) return;
@@ -267,8 +279,8 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Column: Live Card Canvas (Sticky on XL) */}
-          <div className="xl:col-span-7 xl:sticky xl:top-20">
+          {/* Right Column: Live Card Canvas + Recommended Build Guide */}
+          <div className="xl:col-span-7 space-y-5">
             <div className="rounded-xl border border-slate-800 bg-[#0f1623]/95 p-4 sm:p-5 shadow-xl">
               <CardCanvas
                 dolls={dolls}
@@ -278,6 +290,21 @@ export default function HomePage() {
                 commonKeys={keysCatalog.commonKeys}
               />
             </div>
+
+            {catalogLoaded && (
+              <BuildRecommendationPanel
+                activeDoll={activeDoll}
+                recommendation={
+                  activeDoll
+                    ? recommendationsCatalog?.recommendations[activeDoll.id]
+                    : undefined
+                }
+                source={recommendationsCatalog?.source ?? null}
+                weapons={weaponsCatalog.weapons}
+                attachmentSets={weaponsCatalog.attachmentSets}
+                fixedKeys={keysCatalog.fixedKeys}
+              />
+            )}
           </div>
         </div>
       </main>

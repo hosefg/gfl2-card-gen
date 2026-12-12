@@ -410,7 +410,7 @@
     "weaponType": "BLD",
     "element": "Corrosion",
     "accentColor": "#A855F7",
-    "defaultWeaponId": "feathered-edge",
+    "defaultWeaponId": "cause-and-effect",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2820, "def": 770, "hp": 2490, "critRate": 42, "critDmg": 155, "stability": 11 },
     "defaultCombatEffectiveness": 13260
@@ -423,7 +423,7 @@
     "weaponType": "HG",
     "element": "Corrosion",
     "accentColor": "#A855F7",
-    "defaultWeaponId": "hestia",
+    "defaultWeaponId": "requiem-of-doom",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2260, "def": 820, "hp": 2740, "critRate": 26, "critDmg": 130, "stability": 11 },
     "defaultCombatEffectiveness": 12290
@@ -449,7 +449,7 @@
     "weaponType": "RF",
     "element": "Physical",
     "accentColor": "#94A3B8",
-    "defaultWeaponId": "samosek",
+    "defaultWeaponId": "nightwalker-cardamom",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2880, "def": 700, "hp": 2210, "critRate": 46, "critDmg": 162, "stability": 10 },
     "defaultCombatEffectiveness": 13440
@@ -462,7 +462,7 @@
     "weaponType": "RF",
     "element": "Hydro",
     "accentColor": "#0EA5E9",
-    "defaultWeaponId": "guardian-silverwing",
+    "defaultWeaponId": "transience",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2810, "def": 720, "hp": 2280, "critRate": 42, "critDmg": 156, "stability": 10 },
     "defaultCombatEffectiveness": 13220
@@ -475,7 +475,7 @@
     "weaponType": "BLD",
     "element": "Electric",
     "accentColor": "#EAB308",
-    "defaultWeaponId": "feathered-edge",
+    "defaultWeaponId": "twilight-rose",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2380, "def": 820, "hp": 2680, "critRate": 30, "critDmg": 136, "stability": 11 },
     "defaultCombatEffectiveness": 12510
@@ -488,7 +488,7 @@
     "weaponType": "AR",
     "element": "Resonance",
     "accentColor": "#EC4899",
-    "defaultWeaponId": "planeta",
+    "defaultWeaponId": "capitoline",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2910, "def": 760, "hp": 2440, "critRate": 44, "critDmg": 160, "stability": 11 },
     "defaultCombatEffectiveness": 13720
@@ -501,7 +501,7 @@
     "weaponType": "SMG",
     "element": "Hydro",
     "accentColor": "#0EA5E9",
-    "defaultWeaponId": "juggernaut",
+    "defaultWeaponId": "fluffy-nova",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2720, "def": 750, "hp": 2410, "critRate": 40, "critDmg": 152, "stability": 10 },
     "defaultCombatEffectiveness": 13080
@@ -527,7 +527,7 @@
     "weaponType": "AR",
     "element": "Corrosion",
     "accentColor": "#A855F7",
-    "defaultWeaponId": "skylla",
+    "defaultWeaponId": "feral-fang",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2840, "def": 730, "hp": 2360, "critRate": 42, "critDmg": 156, "stability": 10 },
     "defaultCombatEffectiveness": 13390
@@ -540,7 +540,7 @@
     "weaponType": "HG",
     "element": "Corrosion",
     "accentColor": "#A855F7",
-    "defaultWeaponId": "hestia",
+    "defaultWeaponId": "silent-sanction",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2050, "def": 1090, "hp": 3440, "critRate": 22, "critDmg": 124, "stability": 14 },
     "defaultCombatEffectiveness": 12460
@@ -549,11 +549,11 @@
     "id": "soppo",
     "name": "Soppo",
     "rarity": 5,
-    "role": "Vanguard",
+    "role": "Sentinel",
     "weaponType": "AR",
     "element": "Burn",
     "accentColor": "#F97316",
-    "defaultWeaponId": "golden-melody",
+    "defaultWeaponId": "sky-rending-howl",
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2820, "def": 760, "hp": 2480, "critRate": 42, "critDmg": 156, "stability": 11 },
     "defaultCombatEffectiveness": 13480
@@ -570,6 +570,32 @@
     "portrait": "/assets/placeholders/doll-placeholder.svg",
     "baseStats": { "atk": 2760, "def": 780, "hp": 2520, "critRate": 40, "critDmg": 152, "stability": 11 },
     "defaultCombatEffectiveness": 13360
+  },
+  {
+    "id": "nemesis-gnosis",
+    "name": "Nemesis Gnosis",
+    "rarity": 5,
+    "role": "Sentinel",
+    "weaponType": "RF",
+    "element": "Corrosion",
+    "accentColor": "#A855F7",
+    "defaultWeaponId": "sybil",
+    "portrait": "/assets/placeholders/doll-placeholder.svg",
+    "baseStats": { "atk": 2790, "def": 760, "hp": 2480, "critRate": 38, "critDmg": 150, "stability": 9 },
+    "defaultCombatEffectiveness": 13180
+  },
+  {
+    "id": "bathilde",
+    "name": "Bathilde",
+    "rarity": 5,
+    "role": "Support",
+    "weaponType": "MG",
+    "element": "Physical",
+    "accentColor": "#94A3B8",
+    "defaultWeaponId": "njordr",
+    "portrait": "/assets/placeholders/doll-placeholder.svg",
+    "baseStats": { "atk": 2190, "def": 860, "hp": 3020, "critRate": 24, "critDmg": 126, "stability": 10 },
+    "defaultCombatEffectiveness": 12140
   },
   {
     "id": "mosin-nagant",

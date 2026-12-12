@@ -1,0 +1,3917 @@
+{
+  "source": {
+    "name": "C.o.C T-Doll GF2 Analytics 0.4",
+    "url": "https://docs.google.com/spreadsheets/d/1BWMA6dQWHxfpmk7_gWn3ubeNQlCkqMETXEqIYXQW_D8/edit?gid=32428219#gid=32428219",
+    "syncedAt": "2026-12-07"
+  },
+  "recommendations": {
+    "faelynn": {
+      "dollId": "faelynn",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "feral-fang",
+      "signatureWeaponName": "Feral Fang",
+      "investmentPath": {
+        "raw": "V0 > V6 > R1 > R6",
+        "steps": [
+          "V0",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 4, & 6",
+        "primaryNumbers": [
+          1,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector (w/ Loreley), Nemesis Gnosis, Dushevnaya, Lind, Sakura",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector (w/ Loreley)",
+              "Nemesis Gnosis",
+              "Dushevnaya",
+              "Lind",
+              "Sakura"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Corrosion Boost",
+        "primaryId": "corrosion-boost"
+      },
+      "roleTags": [
+        "Corrosion DPS",
+        "Medium Ammo",
+        "AOE DPS",
+        "Dispel",
+        "Infatuated (CC)",
+        "Corrosion Tiles"
+      ]
+    },
+    "mityl": {
+      "dollId": "mityl",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "fluffy-nova",
+      "signatureWeaponName": "Fluffy Nova",
+      "investmentPath": {
+        "raw": "V0>V1>V6>R1",
+        "steps": [
+          "V0",
+          "V1",
+          "V6",
+          "R1"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "4, 5, & 6",
+        "primaryNumbers": [
+          4,
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "4-3",
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Florence, Vector, Liushih",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Florence",
+              "Vector",
+              "Liushih"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Summon Boost",
+        "primaryId": "summon-boost"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Light Ammo",
+        "Has a summon",
+        "Hydro Tiles",
+        "Teleport",
+        "DEF Down II (V1)"
+      ]
+    },
+    "soppo": {
+      "dollId": "soppo",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "sky-rending-howl",
+      "signatureWeaponName": "Sky-Rending Howl",
+      "investmentPath": {
+        "raw": "V0>R1>V6",
+        "steps": [
+          "V0",
+          "R1",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 5, & 6",
+        "primaryNumbers": [
+          1,
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Robella, Lind, Cheyanne",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Robella",
+              "Lind",
+              "Cheyanne"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Ice DPS",
+        "Burn DPS",
+        "Medium Ammo",
+        "AOE DPS",
+        "Ice & Burn Tiles",
+        "Shield"
+      ]
+    },
+    "nemesis-gnosis": {
+      "dollId": "nemesis-gnosis",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "sybil",
+      "signatureWeaponName": "Sybil",
+      "investmentPath": {
+        "raw": "V1>R1>V3>V6",
+        "steps": [
+          "V1",
+          "R1",
+          "V3",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 4, & 6",
+        "primaryNumbers": [
+          1,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Phaetusa, Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Phaetusa",
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Corrosion Boost",
+        "primaryId": "corrosion-boost"
+      },
+      "roleTags": [
+        "Corrosion DPS",
+        "Heavy Ammo",
+        "Support Attack",
+        "Free character"
+      ]
+    },
+    "ots-14": {
+      "dollId": "ots-14",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "capitoline",
+      "signatureWeaponName": "Capitoline",
+      "investmentPath": {
+        "raw": "R1 > V6 > 2 R1 > R6 R1",
+        "steps": [
+          "R1",
+          "V6",
+          "2 R1",
+          "R6 R1"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "3 & 6",
+        "primaryNumbers": [
+          3,
+          6
+        ],
+        "primaryNodes": [
+          "4-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "OTS-14, Zhaohui, Cheyanne",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "OTS-14",
+              "Zhaohui",
+              "Cheyanne"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Any Phase Boost",
+        "primaryId": "phase-strike",
+        "note": "Any elemental Phase Boost matching squad element (or Phase Strike)."
+      },
+      "roleTags": [
+        "Resonance DPS",
+        "Medium Ammo",
+        "Team damage record"
+      ]
+    },
+    "liushih": {
+      "dollId": "liushih",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "transience",
+      "signatureWeaponName": "Transience",
+      "investmentPath": {
+        "raw": "V0 > V1 > R1 > V3 > V6 > R6",
+        "steps": [
+          "V0",
+          "V1",
+          "R1",
+          "V3",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 6",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Liushih, Florence",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Liushih",
+              "Florence"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "Get your ATK to 600 first / HP% > HP > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atk",
+          "hpPct",
+          "hp",
+          "critRate",
+          "critDmg"
+        ],
+        "note": "Reach 600 ATK first; then HP% > HP > CRIT > CRIT DMG"
+      },
+      "attachments": {
+        "raw": "Summon Boost",
+        "primaryId": "summon-boost"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Heavy Ammo",
+        "Has a summon",
+        "HP Scaling",
+        "Movement Down III"
+      ]
+    },
+    "cheyanne": {
+      "dollId": "cheyanne",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "nightwalker-cardamom",
+      "signatureWeaponName": "Nightwalker Cardamom",
+      "investmentPath": {
+        "raw": "V0 > V1 > R1 > V3 > V4 > V6 > R6",
+        "steps": [
+          "V0",
+          "V1",
+          "R1",
+          "V3",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "5, 6, (3rd slot flexible)",
+        "primaryNumbers": [
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Cheyanne, Vepley, Ullrid, Littara",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Cheyanne",
+              "Vepley",
+              "Ullrid",
+              "Littara"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost",
+        "primaryId": "ballistic-boost"
+      },
+      "roleTags": [
+        "Phys DPS",
+        "Heavy Ammo",
+        "Mapwide attack",
+        "Unique DEF Down",
+        "Untargetable"
+      ]
+    },
+    "phaetusa": {
+      "dollId": "phaetusa",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "cause-and-effect",
+      "signatureWeaponName": "Cause and Effect",
+      "investmentPath": {
+        "raw": "V0 > V1 > R1 > V3 > V4 > V6 > R6",
+        "steps": [
+          "V0",
+          "V1",
+          "R1",
+          "V3",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 3",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Phaetusa, Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Phaetusa",
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Close Assault",
+        "primaryId": "close-assault"
+      },
+      "roleTags": [
+        "Melee Damage",
+        "Corrosion DPS",
+        "Blade",
+        "Support Attack"
+      ]
+    },
+    "lainie": {
+      "dollId": "lainie",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "perihelion",
+      "signatureWeaponName": "Perihelion",
+      "investmentPath": {
+        "raw": "V0 > V3/Voymastina R5 > V6 > R1 > R6",
+        "steps": [
+          "V0",
+          "V3/Voymastina R5",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 5, & 6",
+        "primaryNumbers": [
+          1,
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT(1)/HP(3) > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "hp",
+          "critDmg"
+        ],
+        "note": "ATK% > ATK > CRIT(1)/HP(3) > CRIT DMG"
+      },
+      "attachments": {
+        "raw": "Ballistic Boost",
+        "primaryId": "ballistic-boost"
+      },
+      "roleTags": [
+        "Unique DEF Down",
+        "Dispel",
+        "Light Ammo",
+        "Phys DPS"
+      ]
+    },
+    "voymastina": {
+      "dollId": "voymastina",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "6p71",
+      "signatureWeaponName": "6P71",
+      "investmentPath": {
+        "raw": "V3 > V6 > R1 > R5 > R6",
+        "steps": [
+          "V3",
+          "V6",
+          "R1",
+          "R5",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "4, 5, & 6",
+        "primaryNumbers": [
+          4,
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "4-3",
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Voymastina, Vepley, Ullrid, Littara",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Voymastina",
+              "Vepley",
+              "Ullrid",
+              "Littara"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Close Assault",
+        "primaryId": "close-assault"
+      },
+      "roleTags": [
+        "Melee attack",
+        "Physical DPS",
+        "Support Attack"
+      ]
+    },
+    "lewis": {
+      "dollId": "lewis",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "toysmith",
+      "signatureWeaponName": "Toysmith",
+      "investmentPath": {
+        "raw": "V2 > R1 > V6 > R6",
+        "steps": [
+          "V2",
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1 & 6, 2 when off ele, 4 & 3 if needed",
+        "primaryNumbers": [
+          1,
+          6,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "6-3",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Yoohee, Vector, Dushevnaya, Lind",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Yoohee",
+              "Vector",
+              "Dushevnaya",
+              "Lind"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost",
+        "primaryId": "burn-boost"
+      },
+      "roleTags": [
+        "DEF Down II",
+        "Dispel",
+        "Heavy Ammo",
+        "Fire DPS",
+        "Overburn"
+      ]
+    },
+    "robella": {
+      "dollId": "robella",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "wanderer-magnum",
+      "signatureWeaponName": "Wanderer Magnum",
+      "investmentPath": {
+        "raw": "V1 > V3 > V5 > V6 > R1 > R6",
+        "steps": [
+          "V1",
+          "V3",
+          "V5",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 6",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Zhaohui, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Zhaohui",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Freeze Boost",
+        "primaryId": "freeze-boost"
+      },
+      "roleTags": [
+        "Ice DPS",
+        "SMG Ammo",
+        "Dispel",
+        "Def Down II"
+      ]
+    },
+    "leva": {
+      "dollId": "leva",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "schlitzohr",
+      "signatureWeaponName": "Schlitzohr",
+      "investmentPath": {
+        "raw": "V0 > Lenna v0 > Andoris v0 > Jiangyu v0 > Lenna V1 > v1 > v3 > V6 > R1 > R6",
+        "steps": [
+          "V0",
+          "Lenna v0",
+          "Andoris v0",
+          "Jiangyu v0",
+          "Lenna V1",
+          "v1",
+          "v3",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 3, 2 or 6",
+        "primaryNumbers": [
+          1,
+          3,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Jiangyu",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Jiangyu"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Close Assault",
+        "primaryId": "close-assault"
+      },
+      "roleTags": [
+        "Electric DPS",
+        "SMG Ammo",
+        "Dispel",
+        "Support Attack"
+      ]
+    },
+    "lind": {
+      "dollId": "lind",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "thorn-criterion",
+      "signatureWeaponName": "Thorn Criterion",
+      "investmentPath": {
+        "raw": "V1 > V3 > V6 > R1 > R6",
+        "steps": [
+          "V1",
+          "V3",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "4, 6, 5 or 3 (Mechty / QJ)",
+        "primaryNumbers": [
+          4,
+          6,
+          5
+        ],
+        "primaryNodes": [
+          "4-3",
+          "6-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Corrosion Boost",
+        "primaryId": "corrosion-boost"
+      },
+      "roleTags": [
+        "Corrosion DPS",
+        "Shotgun Ammo",
+        "Debuff"
+      ]
+    },
+    "nikketa": {
+      "dollId": "nikketa",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "guardian-silverwing",
+      "signatureWeaponName": "Guardian Silverwing",
+      "investmentPath": {
+        "raw": "V1 > V3 > V6 > R1 > R6",
+        "steps": [
+          "V1",
+          "V3",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 4 & 2/6",
+        "primaryNumbers": [
+          1,
+          4,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Yoohee, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Yoohee",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Hydro Boost",
+        "primaryId": "hydro-boost"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Heavy Ammo",
+        "Counter Attack",
+        "Summon (Kulich)",
+        "Hydro Tiles"
+      ]
+    },
+    "klukai": {
+      "dollId": "klukai",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "skylla",
+      "signatureWeaponName": "Skylla",
+      "investmentPath": {
+        "raw": "V3 > V6 >= R1 > R6",
+        "steps": [
+          "V3",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2, 4, & 5",
+        "primaryNumbers": [
+          2,
+          4,
+          5
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Corrosion Boost",
+        "primaryId": "corrosion-boost"
+      },
+      "roleTags": [
+        "Corrosion DPS",
+        "Medium Ammo",
+        "AoE",
+        "DEF Down (V3)"
+      ]
+    },
+    "makiatto": {
+      "dollId": "makiatto",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "bittersweet-caramel",
+      "signatureWeaponName": "Bittersweet Caramel",
+      "investmentPath": {
+        "raw": "V1 > R1 > V2 > V6 > R6",
+        "steps": [
+          "V1",
+          "R1",
+          "V2",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2, 6, 1 or 5 (If not V5)",
+        "primaryNumbers": [
+          2,
+          6,
+          1
+        ],
+        "primaryNodes": [
+          "2-3",
+          "6-3",
+          "2-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Yoohee, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Yoohee",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Freeze Boost",
+        "primaryId": "freeze-boost"
+      },
+      "roleTags": [
+        "Ice DPS",
+        "Heavy Ammo",
+        "Intercept",
+        "Shield"
+      ]
+    },
+    "papasha": {
+      "dollId": "papasha",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "svarog",
+      "signatureWeaponName": "Svarog",
+      "investmentPath": {
+        "raw": "R1 > V2 > V6 > R6",
+        "steps": [
+          "R1",
+          "V2",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 3, & 4",
+        "primaryNumbers": [
+          1,
+          3,
+          4
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "4-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost",
+        "primaryId": "ballistic-boost"
+      },
+      "roleTags": [
+        "Phys DPS",
+        "Light Ammo",
+        "Has a summon",
+        "Free character",
+        "Free weapon",
+        "Time Gated"
+      ]
+    },
+    "lotta": {
+      "dollId": "lotta",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "expeditionary-pigeon",
+      "signatureWeaponName": "Expeditionary Pigeon",
+      "investmentPath": {
+        "raw": "Free welfare unit",
+        "steps": []
+      },
+      "fixedKeys": {
+        "raw": "1, 3, & 5",
+        "primaryNumbers": [
+          1,
+          3,
+          5
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Freeze Boost",
+        "primaryId": "freeze-boost"
+      },
+      "roleTags": [
+        "Ice DPS",
+        "AOE DPS",
+        "Knockback",
+        "Cover Destruction",
+        "Shotgun ammo"
+      ]
+    },
+    "qiongjiu": {
+      "dollId": "qiongjiu",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "golden-melody",
+      "signatureWeaponName": "Golden Melody",
+      "investmentPath": {
+        "raw": "R1 > V3 > V4 > V5 > R5 > V6 > R6",
+        "steps": [
+          "R1",
+          "V3",
+          "V4",
+          "V5",
+          "R5",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "3, 4, & 5 (1 on some cases)",
+        "primaryNumbers": [
+          3,
+          4,
+          5
+        ],
+        "primaryNodes": [
+          "4-1",
+          "4-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Yoohee, Vector, Dushevnaya, Lind",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Yoohee",
+              "Vector",
+              "Dushevnaya",
+              "Lind"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost > Phase Strike",
+        "primaryId": "burn-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "DEF Down II",
+        "Dispel",
+        "Medium Ammo",
+        "Fire DPS",
+        "Has modkey in the future"
+      ]
+    },
+    "peritya": {
+      "dollId": "peritya",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "optical-illusion",
+      "signatureWeaponName": "Optical Illusion",
+      "investmentPath": {
+        "raw": "R1 > V6 > R6",
+        "steps": [
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 6 (5 if needed)",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Corrosion DPS",
+        "Phys DPS",
+        "AOE DPS",
+        "Dispel",
+        "Heavy Ammo"
+      ]
+    },
+    "tololo": {
+      "dollId": "tololo",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "planeta",
+      "signatureWeaponName": "Planeta",
+      "investmentPath": {
+        "raw": "R1 > V2 > V4 > V5 > R3 > R5",
+        "steps": [
+          "R1",
+          "V2",
+          "V4",
+          "V5",
+          "R3",
+          "R5"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 3 (4 if needed)",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike (V1 and below)",
+        "primaryId": "phase-strike",
+        "note": "Phase Strike (V1 and below)"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Phys DPS",
+        "Extra Turn",
+        "Dispel",
+        "Anti Heal",
+        "Stun"
+      ]
+    },
+    "mosin-nagant": {
+      "dollId": "mosin-nagant",
+      "classTab": "Sentinel",
+      "signatureWeaponId": "samosek",
+      "signatureWeaponName": "Samosek",
+      "investmentPath": {
+        "raw": "R1 > V4 > V6 > R6",
+        "steps": [
+          "R1",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 6",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Yoohee, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Yoohee",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike (V3 and below)",
+        "primaryId": "phase-strike",
+        "note": "Phase Strike (V3 and below)"
+      },
+      "roleTags": [
+        "Electric DPS",
+        "Phys DPS",
+        "Heavy Ammo",
+        "Paralyze",
+        "Support Attack"
+      ]
+    },
+    "nemesis": {
+      "dollId": "nemesis",
+      "classTab": "Sentinel",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Standard 4★ (naturally reaches V6 via recruitment)",
+        "steps": [],
+        "note": "Standard 4★ unit — duplicates come naturally over time."
+      },
+      "fixedKeys": {
+        "raw": "1,2, & 5",
+        "primaryNumbers": [
+          1,
+          2,
+          5
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Corrosiobn DPS",
+        "Phys DPS",
+        "Heavy Ammo",
+        "DEF down II",
+        "Support Attack"
+      ]
+    },
+    "sharkry": {
+      "dollId": "sharkry",
+      "classTab": "Sentinel",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "V2 > V4 > V5 > V6",
+        "steps": [
+          "V2",
+          "V4",
+          "V5",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 3",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike (without Expansion Key)",
+        "primaryId": "phase-strike",
+        "note": "Phase Strike (without Expansion Key)"
+      },
+      "roleTags": [
+        "Burn DPS",
+        "Phys DPS",
+        "Support attack",
+        "Medium Ammo",
+        "Has modkey in the future"
+      ]
+    },
+    "littara": {
+      "dollId": "littara",
+      "classTab": "Sentinel",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Standard 4★ (naturally reaches V6 via recruitment)",
+        "steps": [],
+        "note": "Standard 4★ unit — duplicates come naturally over time."
+      },
+      "fixedKeys": {
+        "raw": "1, 4, & 6",
+        "primaryNumbers": [
+          1,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost",
+        "primaryId": "ballistic-boost"
+      },
+      "roleTags": [
+        "Def Down II",
+        "Vuln I",
+        "Phys DPS",
+        "Support attack",
+        "Heavy Ammo"
+      ]
+    },
+    "welrod": {
+      "dollId": "welrod",
+      "classTab": "Bulwark",
+      "signatureWeaponId": "silent-sanction",
+      "signatureWeaponName": "Silent Sanction",
+      "investmentPath": {
+        "raw": "V3 > V6 > R1 > R6",
+        "steps": [
+          "V3",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 3, & 6",
+        "primaryNumbers": [
+          1,
+          3,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Helen, Lind, Dushevnaya",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Helen",
+              "Lind",
+              "Dushevnaya"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "HP% > HP > ATK% > ATK",
+        "orderedKeys": [
+          "hpPct",
+          "hp",
+          "atkPct",
+          "atk"
+        ]
+      },
+      "attachments": {
+        "raw": "Corrosion Boost",
+        "primaryId": "corrosion-boost"
+      },
+      "roleTags": [
+        "Corrosion Tank",
+        "Light Ammo",
+        "Taunt",
+        "Pull",
+        "Corrosion Tiles",
+        "Stability Loss"
+      ]
+    },
+    "helen": {
+      "dollId": "helen",
+      "classTab": "Bulwark",
+      "signatureWeaponId": "dulcet-defender",
+      "signatureWeaponName": "Dulcet Defender",
+      "investmentPath": {
+        "raw": "V3 > V6 > R1 > R6",
+        "steps": [
+          "V3",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1 & 2",
+        "primaryNumbers": [
+          1,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Helen, Lind, Dushevnaya",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Helen",
+              "Lind",
+              "Dushevnaya"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "CRIT DMG > ATK% > DEF% > ATK",
+        "orderedKeys": [
+          "critDmg",
+          "atkPct",
+          "defPct",
+          "atk"
+        ]
+      },
+      "attachments": {
+        "raw": "Freeze Boost",
+        "primaryId": "freeze-boost"
+      },
+      "roleTags": [
+        "Ice Tank",
+        "Shotgun Ammo",
+        "Sustain",
+        "Shield",
+        "Cleanse",
+        "Buffer"
+      ]
+    },
+    "andoris": {
+      "dollId": "andoris",
+      "classTab": "Bulwark",
+      "signatureWeaponId": "aglaea",
+      "signatureWeaponName": "Aglaea",
+      "investmentPath": {
+        "raw": "R1 > V1 > V6 > R6",
+        "steps": [
+          "R1",
+          "V1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 5, & 4/6",
+        "primaryNumbers": [
+          1,
+          5,
+          4
+        ],
+        "primaryNodes": [
+          "2-1",
+          "6-1",
+          "4-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Andoris > Sabrina",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Andoris",
+              "Sabrina"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "Damage: ATK% > ATK > CRIT > CRIT DMG / Tank: HP% > DEF% > HP > DEF",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg",
+          "hpPct",
+          "defPct",
+          "hp",
+          "def"
+        ],
+        "note": "Damage: ATK% > ATK > CRIT > CRIT DMG • Tank: HP% > DEF% > HP > DEF"
+      },
+      "attachments": {
+        "raw": "Electric Boost (Damage)",
+        "primaryId": "electric-boost",
+        "note": "Electric Boost (Damage)"
+      },
+      "roleTags": [
+        "Electric Tank",
+        "Medium Ammo",
+        "Sustain",
+        "Turret",
+        "Charges"
+      ]
+    },
+    "peri": {
+      "dollId": "peri",
+      "classTab": "Bulwark",
+      "signatureWeaponId": "infernal-valor",
+      "signatureWeaponName": "Infernal Valor",
+      "investmentPath": {
+        "raw": "V1 > V6 > R1 > R6",
+        "steps": [
+          "V1",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1 & 6",
+        "primaryNumbers": [
+          1,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Peri > Ullrid > Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Peri",
+              "Ullrid",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "HP% > HP > ATK% > CRIT DMG",
+        "orderedKeys": [
+          "hpPct",
+          "hp",
+          "atkPct",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost",
+        "primaryId": "burn-boost"
+      },
+      "roleTags": [
+        "Burn DPS",
+        "Light Ammo",
+        "Basic Attack Spam",
+        "SA Initiator"
+      ]
+    },
+    "sabrina": {
+      "dollId": "sabrina",
+      "classTab": "Bulwark",
+      "signatureWeaponId": "mezzaluna",
+      "signatureWeaponName": "Mezzaluna",
+      "investmentPath": {
+        "raw": "Free Unit (V5 > V6 > R1 > R6)",
+        "steps": [
+          "Free Unit (V5",
+          "V6",
+          "R1",
+          "R6)"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 4",
+        "primaryNumbers": [
+          1,
+          2,
+          4
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Sabrina",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Sabrina"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > DEF% > HP% > ATK",
+        "orderedKeys": [
+          "atkPct",
+          "defPct",
+          "hpPct",
+          "atk"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Phys DPS",
+        "Shotgun Ammo",
+        "Movement Down II",
+        "Hydro Weakness",
+        "Cover Destruction"
+      ]
+    },
+    "groza": {
+      "dollId": "groza",
+      "classTab": "Bulwark",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Standard 4★ (naturally reaches V6 via recruitment)",
+        "steps": [],
+        "note": "Standard 4★ unit — duplicates come naturally over time."
+      },
+      "fixedKeys": {
+        "raw": "1, 4, & 6",
+        "primaryNumbers": [
+          1,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Sabrina",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Sabrina"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > HP% > DEF% > ATK",
+        "orderedKeys": [
+          "atkPct",
+          "hpPct",
+          "defPct",
+          "atk"
+        ]
+      },
+      "attachments": {
+        "raw": "Ally Support",
+        "primaryId": "allay-support"
+      },
+      "roleTags": [
+        "Physical DPS",
+        "Movement Down II",
+        "Medium Ammo",
+        "Counter",
+        "Has modkey in the future"
+      ]
+    },
+    "koleda": {
+      "dollId": "koleda",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "chernobog",
+      "signatureWeaponName": "Chernobog",
+      "investmentPath": {
+        "raw": "V0 > V1 > R1 > V4 > V6 > R6",
+        "steps": [
+          "V0",
+          "V1",
+          "R1",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 5, & 6 (mobbing)",
+        "primaryNumbers": [
+          1,
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Koleda Liushih Florence",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Koleda",
+              "Liushih",
+              "Florence"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Summon Boost",
+        "primaryId": "summon-boost"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Medium Ammo",
+        "Summon",
+        "Pull",
+        "DEF Down II (Key 5)"
+      ]
+    },
+    "harpsy": {
+      "dollId": "harpsy",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "enthalpic-antinomy",
+      "signatureWeaponName": "Enthalpic Antinomy",
+      "investmentPath": {
+        "raw": "V0 > V1 > V6 > R1 > R6",
+        "steps": [
+          "V0",
+          "V1",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "4,5, & 6",
+        "primaryNumbers": [
+          4,
+          5,
+          6
+        ],
+        "primaryNodes": [
+          "4-3",
+          "6-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Corrosion Boost > Phase Strike",
+        "primaryId": "corrosion-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Corrosion DPS",
+        "SMG",
+        "Light Ammo",
+        "Displacement"
+      ]
+    },
+    "sakura": {
+      "dollId": "sakura",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "crimson-covenant",
+      "signatureWeaponName": "Crimson Covenant",
+      "investmentPath": {
+        "raw": "V0 > V2 > V6 > R1 > R6",
+        "steps": [
+          "V0",
+          "V2",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,4, 2 or 3",
+        "primaryNumbers": [
+          1,
+          4,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost > Phase Strike",
+        "primaryId": "burn-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Burn DPS",
+        "Light Ammo",
+        "Teleport",
+        "AoE",
+        "Blaze"
+      ]
+    },
+    "belka": {
+      "dollId": "belka",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "sylvan-elf",
+      "signatureWeaponName": "Sylvan Elf",
+      "investmentPath": {
+        "raw": "V3 > R1 > V6 > R6",
+        "steps": [
+          "V3",
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "3, 4, & 5",
+        "primaryNumbers": [
+          3,
+          4,
+          5
+        ],
+        "primaryNodes": [
+          "4-1",
+          "4-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Elec Boost > Phase Strike",
+        "primaryId": "electric-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Electric DPS",
+        "Medium Ammo",
+        "Teleport"
+      ]
+    },
+    "qiuhua": {
+      "dollId": "qiuhua",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "trailblazer",
+      "signatureWeaponName": "Trailblazer",
+      "investmentPath": {
+        "raw": "V3 > R1 > V6 > R6",
+        "steps": [
+          "V3",
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1.2. & 4or6",
+        "primaryNumbers": [
+          1,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost > Phase Strike",
+        "primaryId": "burn-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Burn DPS",
+        "Shotgun Ammo",
+        "Teleport",
+        "Support attack",
+        "Dispel"
+      ]
+    },
+    "faye": {
+      "dollId": "faye",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "hestia",
+      "signatureWeaponName": "Hestia",
+      "investmentPath": {
+        "raw": "V1 > R1 > V4 > V6 > R6",
+        "steps": [
+          "V1",
+          "R1",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2,3, & 6",
+        "primaryNumbers": [
+          2,
+          3,
+          6
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Faye",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Faye"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost > Phase Strike",
+        "primaryId": "ballistic-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Blade",
+        "Light Ammo",
+        "Phys Amp",
+        "Displacement",
+        "Ghosting"
+      ]
+    },
+    "zhaohui": {
+      "dollId": "zhaohui",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "juggernaut",
+      "signatureWeaponName": "Juggernaut",
+      "investmentPath": {
+        "raw": "V1 > V3 > V5 > V6",
+        "steps": [
+          "V1",
+          "V3",
+          "V5",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,2, & 6",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Hydro DPS",
+        "Light Ammo",
+        "Teleport",
+        "Support Attack",
+        "Dispel",
+        "Hydro Debuff"
+      ]
+    },
+    "daiyan": {
+      "dollId": "daiyan",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "heavy-strings",
+      "signatureWeaponName": "Heavy Strings",
+      "investmentPath": {
+        "raw": "V1 > V2 > V4 > V6 > R6",
+        "steps": [
+          "V1",
+          "V2",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1 or 3, 2, & 4",
+        "primaryNumbers": [
+          1,
+          3,
+          2
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "2-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost > Phase Strike",
+        "primaryId": "ballistic-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Phys DPS",
+        "Light ammo",
+        "Medium Ammo",
+        "Dispel"
+      ]
+    },
+    "ullrid": {
+      "dollId": "ullrid",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "feathered-edge",
+      "signatureWeaponName": "Feathered Edge",
+      "investmentPath": {
+        "raw": "R1 > V1 > V2 > V4 > V6 > R6",
+        "steps": [
+          "R1",
+          "V1",
+          "V2",
+          "V4",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,2, & 3 or 5(at v2)",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost > Phase Strike",
+        "primaryId": "ballistic-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Multi Attack",
+        "Phys DPS",
+        "Blade",
+        "Teleport"
+      ]
+    },
+    "vepley": {
+      "dollId": "vepley",
+      "classTab": "Vanguard",
+      "signatureWeaponId": "heart-seeker",
+      "signatureWeaponName": "Heart Seeker",
+      "investmentPath": {
+        "raw": "R1 > V2 > V3 > V6",
+        "steps": [
+          "R1",
+          "V2",
+          "V3",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,3, & 6",
+        "primaryNumbers": [
+          1,
+          3,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vepley, Ullrid, Littara, Sharkry",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vepley",
+              "Ullrid",
+              "Littara",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost > Phase Strike",
+        "primaryId": "ballistic-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Phys DPS",
+        "AOE DPS",
+        "Knockback",
+        "Cover Destruction",
+        "Shotgun ammo"
+      ]
+    },
+    "krolik": {
+      "dollId": "krolik",
+      "classTab": "Vanguard",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Standard 4★ (naturally reaches V6 via recruitment)",
+        "steps": [],
+        "note": "Standard 4★ unit — duplicates come naturally over time."
+      },
+      "fixedKeys": {
+        "raw": "2, 3, &5",
+        "primaryNumbers": [
+          2,
+          3,
+          5
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-1",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost > Phase Strike",
+        "primaryId": "burn-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Burn DPS",
+        "Blade",
+        "Has modkey in the future"
+      ]
+    },
+    "sextans": {
+      "dollId": "sextans",
+      "classTab": "Support",
+      "signatureWeaponId": "twilight-rose",
+      "signatureWeaponName": "Twilight Rose",
+      "investmentPath": {
+        "raw": "V0 > R1 > V2 > V6 > R6",
+        "steps": [
+          "V0",
+          "R1",
+          "V2",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,4, & 6",
+        "primaryNumbers": [
+          1,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Sextans, Dushevnaya, Lind",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Sextans",
+              "Dushevnaya",
+              "Lind"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Close Assault > Phase Strike",
+        "primaryId": "close-assault",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Electric Support",
+        "Melee / Blade",
+        "DEF Down II",
+        "DMG Taken Up",
+        "Buffer"
+      ]
+    },
+    "loreley": {
+      "dollId": "loreley",
+      "classTab": "Support",
+      "signatureWeaponId": "nighttide-nocturne",
+      "signatureWeaponName": "Nighttide Nocturne",
+      "investmentPath": {
+        "raw": "V0 > V2 > R1 > V6 > R6",
+        "steps": [
+          "V0",
+          "V2",
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,2, & 3",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Lind",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Lind"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost > Phase Strike",
+        "primaryId": "burn-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Burn Support",
+        "Heavy Ammo",
+        "Summon",
+        "Damage Null",
+        "Guts"
+      ]
+    },
+    "basti": {
+      "dollId": "basti",
+      "classTab": "Support",
+      "signatureWeaponId": "requiem-of-doom",
+      "signatureWeaponName": "Requiem of Doom",
+      "investmentPath": {
+        "raw": "V0 > R1 > V3 (iffy) > V6 > R6",
+        "steps": [
+          "V0",
+          "R1",
+          "V3 (iffy)",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2,3, & 5",
+        "primaryNumbers": [
+          2,
+          3,
+          5
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-1",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Corro Boost > Phase Strike",
+        "primaryId": "corrosion-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Corrosion Buffer",
+        "Light Ammo",
+        "ATK Up II",
+        "Dispel",
+        "Corro Tiles",
+        "Lifesteal"
+      ]
+    },
+    "bathilde": {
+      "dollId": "bathilde",
+      "classTab": "Support",
+      "signatureWeaponId": "njordr",
+      "signatureWeaponName": "Njörðr",
+      "investmentPath": {
+        "raw": "Free welfare unit (all dupes obtainable)",
+        "steps": []
+      },
+      "fixedKeys": {
+        "raw": "1, 2, & 6",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG / DEF% > DEF > ATK% > ATK",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg",
+          "defPct",
+          "def"
+        ],
+        "note": "ATK% > ATK > CRIT > CRIT DMG • DEF% > DEF > ATK% > ATK"
+      },
+      "attachments": {
+        "raw": "Ballistic Boost",
+        "primaryId": "ballistic-boost"
+      },
+      "roleTags": [
+        "Phys Support",
+        "Heavy Ammo",
+        "Summon",
+        "Free Character"
+      ]
+    },
+    "alva": {
+      "dollId": "alva",
+      "classTab": "Support",
+      "signatureWeaponId": "6p33",
+      "signatureWeaponName": "6P33",
+      "investmentPath": {
+        "raw": "V0 > R1 (high priority) > V2 > V6 > R6",
+        "steps": [
+          "V0",
+          "R1 (high priority)",
+          "V2",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2, 4/5, & 6",
+        "primaryNumbers": [
+          2,
+          4,
+          5
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Freeze Boost > Phase Strike",
+        "primaryId": "freeze-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Ice Support",
+        "Medium Ammo",
+        "Intercept",
+        "Shield",
+        "Shield Break"
+      ]
+    },
+    "lenna": {
+      "dollId": "lenna",
+      "classTab": "Support",
+      "signatureWeaponId": "lowenjunges",
+      "signatureWeaponName": "Löwenjunges",
+      "investmentPath": {
+        "raw": "V0 > V1 (high priority) > V2 > V6 > R6",
+        "steps": [
+          "V0",
+          "V1 (high priority)",
+          "V2",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1/2, 4, & 5",
+        "primaryNumbers": [
+          1,
+          2,
+          4
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Electric Support",
+        "Light Ammo",
+        "Electric Weakness",
+        "Stab Buff",
+        "Buffer"
+      ]
+    },
+    "florence": {
+      "dollId": "florence",
+      "classTab": "Support",
+      "signatureWeaponId": "iaso",
+      "signatureWeaponName": "Iaso",
+      "investmentPath": {
+        "raw": "V0>V1/R1>V3>V6>R6",
+        "steps": [
+          "V0",
+          "V1/R1",
+          "V3",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,3, & 4",
+        "primaryNumbers": [
+          1,
+          3,
+          4
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "4-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Semen demon",
+        "Def down",
+        "Cleanse",
+        "SUStain",
+        "Summon user",
+        "Light ammo"
+      ]
+    },
+    "jiangyu": {
+      "dollId": "jiangyu",
+      "classTab": "Support",
+      "signatureWeaponId": "leaping-tiger",
+      "signatureWeaponName": "Leaping Tiger",
+      "investmentPath": {
+        "raw": "V0>V2>R1>V6>R6",
+        "steps": [
+          "V0",
+          "V2",
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2,5, & 4/1",
+        "primaryNumbers": [
+          2,
+          5,
+          4
+        ],
+        "primaryNodes": [
+          "2-3",
+          "6-1",
+          "4-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Dushevnaya, Lind, Vepley, Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Dushevnaya",
+              "Lind",
+              "Vepley",
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Elec Boost > Phase Strike",
+        "primaryId": "electric-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Electric Support",
+        "DEF Down II",
+        "Electric Weakness",
+        "Stab Shred",
+        "Intercept"
+      ]
+    },
+    "springfield": {
+      "dollId": "springfield",
+      "classTab": "Support",
+      "signatureWeaponId": "radiance",
+      "signatureWeaponName": "Radiance",
+      "investmentPath": {
+        "raw": "V1 > R1/V2 > V3 > V5 > V6 > R6",
+        "steps": [
+          "V1",
+          "R1/V2",
+          "V3",
+          "V5",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2,3, & 5",
+        "primaryNumbers": [
+          2,
+          3,
+          5
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-1",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Peri, Colphne, Centaureissi/Ullrid",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Peri",
+              "Colphne",
+              "Centaureissi/Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "V0-V5: HP% > ATK% > HP / V6 : HP% > HP > CRIT",
+        "orderedKeys": [
+          "hpPct",
+          "atkPct",
+          "hp",
+          "critRate"
+        ],
+        "note": "V0-V5: HP% > ATK% > HP • V6 : HP% > HP > CRIT"
+      },
+      "attachments": {
+        "raw": "Hydro Boost > Phase Strike",
+        "primaryId": "hydro-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Dispel",
+        "Heal",
+        "Stab debuff",
+        "Water Weakness Implement",
+        "ATK",
+        "Cleanse"
+      ]
+    },
+    "yoohee": {
+      "dollId": "yoohee",
+      "classTab": "Support",
+      "signatureWeaponId": "sparkling-centerstage",
+      "signatureWeaponName": "Sparkling Centerstage",
+      "investmentPath": {
+        "raw": "V1 > V2 > V3 > R1 > V6 > R6",
+        "steps": [
+          "V1",
+          "V2",
+          "V3",
+          "R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2&4 for comfort, 1&6 for damage",
+        "primaryNumbers": [
+          2,
+          4,
+          1
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-3",
+          "2-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley, Yoohee, Vector* | CRIT: Ullrid, Sharkry",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley",
+              "Yoohee",
+              "Vector"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Ballistic Boost > Phase Strike",
+        "primaryId": "ballistic-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Phys Support",
+        "Medium Ammo",
+        "Dispel",
+        "Heal",
+        "Dance",
+        "Overpen"
+      ]
+    },
+    "vector": {
+      "dollId": "vector",
+      "classTab": "Support",
+      "signatureWeaponId": "banshees-whisper",
+      "signatureWeaponName": "Banshee's Whisper",
+      "investmentPath": {
+        "raw": "V1 > R1 > V2 > R6 > V6",
+        "steps": [
+          "V1",
+          "R1",
+          "V2",
+          "R6",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "6, 2, 3 or 4",
+        "primaryNumbers": [
+          6,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "6-3",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Vector, Dushevnaya, Lind, Vepley",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Vector",
+              "Dushevnaya",
+              "Lind",
+              "Vepley"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% >ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Burn Boost > Phase Strike",
+        "primaryId": "burn-boost",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Dispel",
+        "Weakness implement",
+        "Burn Amplifier",
+        "Support Attack",
+        "Light Ammo"
+      ]
+    },
+    "mechty": {
+      "dollId": "mechty",
+      "classTab": "Support",
+      "signatureWeaponId": "daydream",
+      "signatureWeaponName": "Daydream",
+      "investmentPath": {
+        "raw": "R1 > V6",
+        "steps": [
+          "R1",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "2, 4, & 5",
+        "primaryNumbers": [
+          2,
+          4,
+          5
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley, Yoohee, Vector*, Dushevnaya | CRIT: Ullrid, Sharkry",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley",
+              "Yoohee",
+              "Vector",
+              "Dushevnaya"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% >ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Dispel",
+        "Weakness implement",
+        "Corrosion Amplifier",
+        "Aoe Amplifier",
+        "Medium Ammo"
+      ]
+    },
+    "centaureissi": {
+      "dollId": "centaureissi",
+      "classTab": "Support",
+      "signatureWeaponId": "maids-rules",
+      "signatureWeaponName": "Maid's Rules",
+      "investmentPath": {
+        "raw": "V1 > V2 > V6 > R1 > R6",
+        "steps": [
+          "V1",
+          "V2",
+          "V6",
+          "R1",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 4, & 5",
+        "primaryNumbers": [
+          1,
+          4,
+          5
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley, Cheeta | CRIT: Ullrid, Sharkry | HP: Centaureissi, Colphne",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley",
+              "Cheeta"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid",
+              "Sharkry"
+            ]
+          },
+          {
+            "label": "HP",
+            "items": [
+              "Centaureissi",
+              "Colphne"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% >ATK >CRIT >CRIT DMG > / HP% >HP",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg",
+          "hpPct",
+          "hp"
+        ],
+        "note": "ATK% >ATK >CRIT >CRIT DMG > • HP% >HP"
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Heal",
+        "Cleanse",
+        "Dispel",
+        "Medium Ammo",
+        "Has modkey in the future"
+      ]
+    },
+    "dushevnaya": {
+      "dollId": "dushevnaya",
+      "classTab": "Support",
+      "signatureWeaponId": "eulogistic-verse",
+      "signatureWeaponName": "Eulogistic Verse",
+      "investmentPath": {
+        "raw": "V1 / R1 > V6 > R6",
+        "steps": [
+          "V1 / R1",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,2 & 3",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley, Yoohee, Vector*, Dushevnaya | CRIT: Ullrid, Sharkry",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley",
+              "Yoohee",
+              "Vector",
+              "Dushevnaya"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid",
+              "Sharkry"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Ice Amplifier",
+        "Heavy Ammo",
+        "AoE",
+        "Modkey"
+      ]
+    },
+    "suomi": {
+      "dollId": "suomi",
+      "classTab": "Support",
+      "signatureWeaponId": "unspoken-calling",
+      "signatureWeaponName": "Unspoken Calling",
+      "investmentPath": {
+        "raw": "R1 / V1 > V2 > V6 > R6",
+        "steps": [
+          "R1 / V1",
+          "V2",
+          "V6",
+          "R6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1,2 & 6",
+        "primaryNumbers": [
+          1,
+          2,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "Suomi, Sabrina",
+        "groups": [
+          {
+            "label": "Recommended",
+            "items": [
+              "Suomi",
+              "Sabrina"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > DEF%/HP%",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "defPct",
+          "hpPct"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike = Ultimate Pursuit = Emergency Repair (v1)",
+        "primaryId": "phase-strike",
+        "fallbackId": "ultimate-pursuit",
+        "note": "Phase Strike = Ultimate Pursuit = Emergency Repair (v1)"
+      },
+      "roleTags": [
+        "Ice Support",
+        "Light Ammo",
+        "Cleanse",
+        "Shield",
+        "Heal",
+        "Ice Weakness"
+      ]
+    },
+    "ksenia": {
+      "dollId": "ksenia",
+      "classTab": "Support",
+      "signatureWeaponId": "stetchkin",
+      "signatureWeaponName": "Stechkin",
+      "investmentPath": {
+        "raw": "R6 > V1 > V4 >V6",
+        "steps": [
+          "R6",
+          "V1",
+          "V4",
+          "V6"
+        ]
+      },
+      "fixedKeys": {
+        "raw": "1, 4, & 6",
+        "primaryNumbers": [
+          1,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley, Cheeta | CRIT: Ullrid, Sharkry | HP: Ksenia, Colphne",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley",
+              "Cheeta"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid",
+              "Sharkry"
+            ]
+          },
+          {
+            "label": "HP",
+            "items": [
+              "Ksenia",
+              "Colphne"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > DEF%/HP%",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "defPct",
+          "hpPct"
+        ]
+      },
+      "attachments": {
+        "raw": "Emergency Repair > Phase Strike",
+        "primaryId": "emergency-repair",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Buffer",
+        "Heal",
+        "Light ammo"
+      ]
+    },
+    "cheeta": {
+      "dollId": "cheeta",
+      "classTab": "Support",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Free welfare unit",
+        "steps": []
+      },
+      "fixedKeys": {
+        "raw": "1,2, 3 or 5",
+        "primaryNumbers": [
+          1,
+          2,
+          3
+        ],
+        "primaryNodes": [
+          "2-1",
+          "2-3",
+          "4-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley, Cheeta | CRIT: Ullrid, Sharkry | HP: Ksenia",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley",
+              "Cheeta"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid",
+              "Sharkry"
+            ]
+          },
+          {
+            "label": "HP",
+            "items": [
+              "Ksenia"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > DEF%/HP%",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "defPct",
+          "hpPct"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Buffer",
+        "Heal",
+        "Light ammo"
+      ]
+    },
+    "nagant": {
+      "dollId": "nagant",
+      "classTab": "Support",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Standard 4★ (naturally reaches V6 via recruitment)",
+        "steps": [],
+        "note": "Standard 4★ unit — duplicates come naturally over time."
+      },
+      "fixedKeys": {
+        "raw": "2,4, & 6",
+        "primaryNumbers": [
+          2,
+          4,
+          6
+        ],
+        "primaryNodes": [
+          "2-3",
+          "4-3",
+          "6-3"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Vepley | CRIT: Ullrid",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Vepley"
+            ]
+          },
+          {
+            "label": "CRIT",
+            "items": [
+              "Ullrid"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > CRIT > CRIT DMG",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "critRate",
+          "critDmg"
+        ]
+      },
+      "attachments": {
+        "raw": "Phase Strike",
+        "primaryId": "phase-strike"
+      },
+      "roleTags": [
+        "Buffer",
+        "Heal",
+        "Light ammo"
+      ]
+    },
+    "colphne": {
+      "dollId": "colphne",
+      "classTab": "Support",
+      "signatureWeaponId": null,
+      "signatureWeaponName": null,
+      "investmentPath": {
+        "raw": "Standard 4★ (naturally reaches V6 via recruitment)",
+        "steps": [],
+        "note": "Standard 4★ unit — duplicates come naturally over time."
+      },
+      "fixedKeys": {
+        "raw": "1,3, & 5",
+        "primaryNumbers": [
+          1,
+          3,
+          5
+        ],
+        "primaryNodes": [
+          "2-1",
+          "4-1",
+          "6-1"
+        ]
+      },
+      "commonKeys": {
+        "raw": "ATK: Cheeta | HP: Centaureissi, Colphne",
+        "groups": [
+          {
+            "label": "ATK",
+            "items": [
+              "Cheeta"
+            ]
+          },
+          {
+            "label": "HP",
+            "items": [
+              "Centaureissi",
+              "Colphne"
+            ]
+          }
+        ]
+      },
+      "statPriority": {
+        "raw": "ATK% > ATK > DEF%/HP%",
+        "orderedKeys": [
+          "atkPct",
+          "atk",
+          "defPct",
+          "hpPct"
+        ]
+      },
+      "attachments": {
+        "raw": "Emergency Repair > Phase Strike",
+        "primaryId": "emergency-repair",
+        "fallbackId": "phase-strike"
+      },
+      "roleTags": [
+        "Buffer",
+        "Heal",
+        "Light ammo"
+      ]
+    }
+  }
+}
